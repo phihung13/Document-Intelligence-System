@@ -1,0 +1,12 @@
+commercial adjustment memo
+
+issuer north ridge auto systems
+customer lotus central retail
+
+reference invoice nra-9921
+memo date 20-08-2026
+
+approved commercial rebate 1,000 usd
+to be applied on next billing cycle only
+this memo does not replace the current invoice
+no refund issued at this stage

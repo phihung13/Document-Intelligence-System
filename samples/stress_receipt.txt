@@ -1,0 +1,15 @@
+payment receipt finance log
+
+received by north ridge automation systems company limited
+payer lotus central retail jsc
+
+rcpt no 5510-aug
+date received august 19, 2026
+
+against invoice nra-9921
+funds received usd 30,000
+bank transfer confirmed
+
+note:
+advance installment only.
+remaining amount to be collected after acceptance certificate.

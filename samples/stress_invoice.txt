@@ -1,0 +1,27 @@
+invoice copy / customer billing
+
+seller north ridge automation systems co ltd
+buyer lotus central retail joint stock company
+
+invoice ref NRA-9921
+issued on 18/08/2026
+due in 7 days
+
+scope:
+40 smart shelf sensors
+12 gateway controllers
+deployment + calibration support
+
+pricing
+equipment subtotal usd 58,000
+service fee usd 6,000
+promo discount usd 4,000
+net before tax usd 60,000
+vat 10 pct usd 6,000
+grand total usd 66,000.00
+
+payment terms:
+30,000 upfront
+36,000 after site acceptance
+
+linked agreement msa nra lot-88

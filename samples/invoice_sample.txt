@@ -1,0 +1,41 @@
+COMMERCIAL TAX INVOICE
+
+Invoice Number: INV-2026-4589
+Invoice Date: 2026-07-12
+Due Date: 2026-07-22
+
+Supplier Information
+Company Name: Meridian Industrial Equipment Co., Ltd.
+Registered Address: Lot 12, East Manufacturing Zone, Binh Duong, Vietnam
+Tax Code: 3702991881
+Contact: accounts@meridian-equip.vn
+
+Bill To
+Customer Name: Golden Field Retail Joint Stock Company
+Billing Address: 85 Nguyen Hue Boulevard, District 1, Ho Chi Minh City, Vietnam
+Customer Tax Code: 0317829910
+
+Reference Contract: SUPPLY-2026-117
+
+Description of Goods and Services
+1. Heavy-duty warehouse shelving system, quantity 40 units
+2. Handheld barcode scanners, quantity 25 units
+3. Installation and onsite setup service
+4. System testing and handover support
+
+Commercial Terms
+Subtotal: 47,500.00 USD
+Discount: 2,500.00 USD
+Net Amount: 45,000.00 USD
+VAT (10%): 4,500.00 USD
+Grand Total: 49,500.00 USD
+Currency: USD
+
+Payment Terms
+- 50% advance payment upon invoice issuance
+- Remaining 50% after installation signoff
+- Payment due within 10 calendar days from invoice date
+
+Remarks
+This invoice is issued under the terms of Supply and Installation Agreement SUPPLY-2026-117.
+Please transfer payment to Meridian Industrial Equipment Co., Ltd. using invoice number INV-2026-4589 as reference.
